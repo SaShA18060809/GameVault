@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameVault — Каталог, Деталі, Підписка та Профіль</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ШАПКА САЙТУ -->
+  <header class="header">
+    <div class="header-left">
+      <a href="#catalog-section" class="logo">
+        <span class="logo-badge">GV</span>
+        <span class="logo-title">GameVault</span>
+      </a>
+      <nav class="nav">
+        <a href="#catalog-section" class="nav-link">Бібліотека</a>
+        <a href="#details-section" class="nav-link">Спільнота</a>
+        <a href="#pricing-section" class="nav-link">Підписка</a>
+        <a href="#profile-section" class="nav-link">Профіль</a>
+      </nav>
+    </div>
+
+    <div class="header-right">
+      <div class="search-box">
+        <input type="text" placeholder="Пошук..." aria-label="Пошук ігор">
+      </div>
+      <a href="#profile-section" class="user-profile">
+        <img src="images/user-avatar.jpg" alt="Аватар" class="header-avatar-img">
+        <span>Гравець1</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1 РОЗДІЛ: КАТАЛОГ ІГОР -->
+    <section id="catalog-section" class="catalog-container">
+
+      <!-- САЙДБАР: ФІЛЬТРИ -->
+      <aside class="sidebar">
+        <h3 class="sidebar-title">Фільтри</h3>
+
+        <div class="filter-group">
+          <h4>Жанри</h4>
+          <label class="radio-item" for="genre-action"><input type="radio" id="genre-action" name="genre"> Екшн</label>
+          <label class="radio-item" for="genre-rpg"><input type="radio" id="genre-rpg" name="genre" checked> RPG</label>
+          <label class="radio-item" for="genre-strategy"><input type="radio" id="genre-strategy" name="genre"> Стратегії</label>
+          <label class="radio-item" for="genre-indie"><input type="radio" id="genre-indie" name="genre"> Інді</label>
+          <label class="radio-item" for="genre-role"><input type="radio" id="genre-role" name="genre"> Рольовий</label>
+          <label class="radio-item" for="genre-shooter"><input type="radio" id="genre-shooter" name="genre"> Шутер</label>
+        </div>
+
+        <div class="filter-group">
+          <h4>Роки випуску <span class="range-val">2017 - 2024</span></h4>
+          <input type="range" class="range-slider" min="2010" max="2024" value="2024" aria-label="Рік випуску">
+        </div>
+
+        <div class="filter-group">
+          <h4>Платформа</h4>
+          <div class="platform-btns">
+            <button type="button" class="btn-platform active">PC</button>
+            <button type="button" class="btn-platform">PlayStation</button>
+            <button type="button" class="btn-platform">Xbox</button>
+            <button type="button" class="btn-platform">Nintendo</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ОСНОВНИЙ КОНТЕНТ КАТАЛОГУ -->
+      <div class="main-content">
+
+        <!-- БАНЕР FORTNITE -->
+        <section class="hero-banner hero-bg">
+          <div class="hero-info">
+            <span class="badge badge-cyan">ТОП ТИЖНЯ</span>
+            <h1>FORTNITE</h1>
+            <p>Беріть участь у королівській битві, будуйте захисні споруди та змагайтеся з мільйонами гравців по всьому світу.</p>
+            <button type="button" class="btn btn--primary" onclick="document.getElementById('details-section').scrollIntoView({ behavior: 'smooth' });">Дізнатися більше</button>
+          </div>
+        </section>
+
+        <!-- ПАНЕЛЬ КАТЕГОРИЙ -->
+        <div class="catalog-bar">
+          <div class="tags-list">
+            <button type="button" class="tag-btn active">Всі</button>
+            <button type="button" class="tag-btn">Екшн</button>
+            <button type="button" class="tag-btn">RPG</button>
+            <button type="button" class="tag-btn">Стратегії</button>
+            <button type="button" class="tag-btn">Інді</button>
+            <button type="button" class="tag-btn">Спорт</button>
+          </div>
+          <span class="results-text">Показано 6 із 120 ігор</span>
+        </div>
+
+        <!-- СІТКА КАРТОК (3 В РЯД) -->
+        <div class="games-grid">
+
+          <article class="game-card">
+            <div class="card-thumb">
+              <img src="images/fortnite-banner.jpg" alt="FORTNITE" class="thumb-img" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-year">2017</span>
+                <span class="badge badge-cyan">TOP</span>
+              </div>
+              <h3>FORTNITE</h3>
+              <p>Беріть участь у королівській битві та створюйте власні світи.</p>
+              <div class="card-footer">
+                <span class="stars">★★★★☆</span>
+                <span class="genre-tag">Шутер</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="card-thumb">
+              <img src="images/metro-exodus.jpg" alt="METRO EXODUS" class="thumb-img" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-year">2019</span>
+                <span class="badge badge-purple">BESTSELLER</span>
+              </div>
+              <h3>Metro Exodus</h3>
+              <p>Подорожуйте постапокаліптичним світом на потязі «Аврора».</p>
+              <div class="card-footer">
+                <span class="stars">★★★★★</span>
+                <span class="genre-tag">Екшн/RPG</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="card-thumb">
+              <img src="images/crimson-desert.jpg" alt="CRIMSON DESERT" class="thumb-img" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-year">2024</span>
+                <span class="badge badge-gray">ОЧІКУЄТЬСЯ</span>
+              </div>
+              <h3>Crimson Desert</h3>
+              <p>Епічна пригодницька екшн-гра у відкритому світі фентезі.</p>
+              <div class="card-footer">
+                <span class="stars">★★★★☆</span>
+                <span class="genre-tag">RPG</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="card-thumb">
+              <img src="images/ghostwire-tokyo.jpg" alt="GHOSTWIRE TOKYO" class="thumb-img" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-year">2022</span>
+                <span class="badge badge-gray">ОЧІКУЄТЬСЯ</span>
+              </div>
+              <h3>Ghostwire Tokyo</h3>
+              <p>Зіткніться з невідомим та врятуйте Токіо від надприродного.</p>
+              <div class="card-footer">
+                <span class="stars">★★★★☆</span>
+                <span class="genre-tag">Екшн</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="card-thumb">
+              <img src="images/pubg.jpg" alt="PUBG" class="thumb-img" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-year">2017</span>
+                <span class="badge badge-cyan">TOP</span>
+              </div>
+              <h3>PUBG</h3>
+              <p>Класичний батл-рояль: висаджуйтесь, шукайте лут та виживайте.</p>
+              <div class="card-footer">
+                <span class="stars">★★★★☆</span>
+                <span class="genre-tag">Шутер</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="card-thumb">
+              <img src="images/silent-hill-2.jpg" alt="SILENT HILL 2" class="thumb-img" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-year">2024</span>
+                <span class="badge badge-gray">ОЧІКУЄТЬСЯ</span>
+              </div>
+              <h3>Silent Hill 2</h3>
+              <p>Ремейк культового психологічного хорору від Bloober Team.</p>
+              <div class="card-footer">
+                <span class="stars">★★★★★</span>
+                <span class="genre-tag">Хорор</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="load-more-wrap">
+          <button type="button" class="btn btn--outline" onclick="document.getElementById('details-section').scrollIntoView({ behavior: 'smooth' });">Перейти до деталей гри ↓</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- РОЗДІЛЮВАЧ -->
+    <hr class="page-divider">
+
+    <!-- 2 РОЗДІЛ: ДЕТАЛІ ГРИ -->
+    <section id="details-section">
+
+      <!-- ГЕРОЙ-БАНЕР ІГРИ -->
+      <div class="game-hero details-hero">
+        <div class="game-hero-info">
+          <div class="hero-tags">
+            <span class="badge badge-cyan">ЕКШН</span>
+            <span class="badge badge-purple">PC / PLAYSTATION / XBOX</span>
+          </div>
+          <h1>FORTNITE</h1>
+          <p class="game-meta">Розробник: <span>Epic Games</span> | Видавець: <span>Epic Games</span> | <span>2017</span></p>
+        </div>
+
+        <div class="hero-rating-box">
+          <div class="rating-num">4.8</div>
+          <div class="rating-stars">★★★★★</div>
+          <div class="rating-count">142 відгуки</div>
+        </div>
+      </div>
+
+      <!-- ПАНЕЛЬ КНОПОК ДІЙ -->
+      <div class="action-bar">
+        <button type="button" class="btn btn--primary">Додати до бібліотеки</button>
+        <button type="button" class="btn btn--ghost">Позначити як в процесі</button>
+        <button type="button" class="btn btn--ghost">Позначити як пройдену</button>
+      </div>
+
+      <!-- ОСНОВНИЙ КОНТЕНТ СТОРІНКИ ДЕТАЛЕЙ -->
+      <div class="details-container">
+
+        <!-- ЛІВИЙ БЛОК -->
+        <div class="main-info">
+
+          <nav class="tabs-nav">
+            <a href="#details-section" class="tab-item active">Про гру</a>
+            <a href="#details-section" class="tab-item">Відео</a>
+            <a href="#details-section" class="tab-item">Світлини</a>
+            <a href="#details-section" class="tab-item">Відгуки</a>
+          </nav>
+
+          <p class="description-text">
+            Стрибай із бойового автобуса у вир шалених перестрілок, будуй, виживай та забирай свою королівську перемогу! Обирай свій стиль — від блискавичного будівництва фортів до чистої стрільби в режимі без споруд. Приміряй культові скіни улюблених героїв поп-культури та пиши власну історію тріумфу в кожному сезоні.
+          </p>
+
+          <!-- ВІДЕО ТРЕЙЛЕР ГРИ -->
+          <div>
+            <h2 class="section-title">ВІДЕО ТРЕЙЛЕР</h2>
+            <div class="video-container">
+              <video controls poster="images/fortnite-banner.jpg" class="game-video">
+                <source src="videos/fortnite-trailer.mp4" type="video/mp4">
+                Ваш браузер не підтримує відтворення відео.
+              </video>
+            </div>
+          </div>
+
+          <!-- СВІТЛИНИ -->
+          <div>
+            <h2 class="section-title">СВІТЛИНИ</h2>
+            <div class="screenshots-grid">
+              <img src="images/fortnite-shot1.jpg" alt="Скріншот зі статуєю" class="screenshot-img" loading="lazy">
+              <img src="images/fortnite-hero.jpg" alt="Постер Fortnite Chapter 5" class="screenshot-img" loading="lazy">
+            </div>
+          </div>
+
+          <!-- ТАБЛИЦЯ СИСТЕМНИХ ВИМОГ -->
+          <div>
+            <h2 class="section-title">СИСТЕМНІ ВИМОГИ</h2>
+            <div class="table-wrap">
+              <table class="specs-table">
+                <caption>Офіційні системні вимоги для ПК (актуально для поточного сезону)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Компонент</th>
+                    <th scope="col">Мінімальні</th>
+                    <th scope="col">Рекомендовані</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">ОС</th>
+                    <td>Windows 10 (64-bit)</td>
+                    <td>Windows 10/11 (64-bit)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Процесор</th>
+                    <td>Core i3-3225 3.3 GHz</td>
+                    <td>Core i5-7300U 3.5 GHz / Ryzen 3 3300U</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Оперативна пам'ять</th>
+                    <td>8 ГБ RAM</td>
+                    <td>16 ГБ RAM або більше</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Відеокарта</th>
+                    <td>Intel HD 4000 / Radeon Vega 8</td>
+                    <td>NVIDIA GTX 960 / AMD R9 280</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Місце на диску</th>
+                    <td>40 ГБ HDD</td>
+                    <td>40 ГБ NVMe SSD</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- ФОРМА ДОДАВАННЯ РЕЦЕНЗІЇ -->
+          <div>
+            <h2 class="section-title">НАПИСАТИ РЕЦЕНЗІЮ</h2>
+            <form class="gv-form" action="#" method="post">
+
+              <fieldset class="gv-form__group">
+                <legend class="gv-form__legend">Дані гравця</legend>
+
+                <div class="gv-form__row">
+                  <div class="gv-form__col">
+                    <label class="gv-form__label" for="rev-nick">Ваш нікнейм *</label>
+                    <input class="gv-form__field" type="text" id="rev-nick" name="nickname"
+                           placeholder="Наприклад: ShadowHunter" minlength="3" maxlength="20" required>
+                  </div>
+
+                  <div class="gv-form__col">
+                    <label class="gv-form__label" for="rev-email">Електронна пошта *</label>
+                    <input class="gv-form__field" type="email" id="rev-email" name="email"
+                           placeholder="player@gamevault.ua" required>
+                  </div>
+                </div>
+
+                <div class="gv-form__row">
+                  <div class="gv-form__col">
+                    <label class="gv-form__label" for="rev-platform">Платформа, на якій грали</label>
+                    <select class="gv-form__field" id="rev-platform" name="platform">
+                      <option value="pc">PC (Windows)</option>
+                      <option value="ps5">PlayStation 5</option>
+                      <option value="xbox">Xbox Series X|S</option>
+                      <option value="switch">Nintendo Switch</option>
+                    </select>
+                  </div>
+
+                  <div class="gv-form__col">
+                    <label class="gv-form__label" for="rev-date">Дата проходження</label>
+                    <input class="gv-form__field" type="date" id="rev-date" name="play_date">
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="gv-form__group">
+                <legend class="gv-form__legend">Чи рекомендуєте ви цю гру?</legend>
+                <div class="gv-form__radio-group">
+                  <label class="gv-form__check-label" for="rec-yes">
+                    <input type="radio" id="rec-yes" name="recommend" value="yes" checked>
+                    Так, однозначно рекомендую
+                  </label>
+                  <label class="gv-form__check-label" for="rec-no">
+                    <input type="radio" id="rec-no" name="recommend" value="no">
+                    Ні, не рекомендую
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="gv-form__group">
+                <legend class="gv-form__legend">Ваші враження</legend>
+
+                <label class="gv-form__label" for="rev-text">Текст рецензії (мін. 15 символів) *</label>
+                <textarea class="gv-form__field gv-form__textarea" id="rev-text" name="review_text"
+                          rows="4" minlength="15" maxlength="500"
+                          placeholder="Поділіться враженнями від геймплею, графіки та оптимізації..." required></textarea>
+
+                <label class="gv-form__check-label gv-form__agree" for="rev-agree">
+                  <input type="checkbox" id="rev-agree" name="agree" required>
+                  Я погоджуюсь із правилами публікації відгуків на GameVault *
+                </label>
+              </fieldset>
+
+              <button class="btn btn--primary" type="submit">Опублікувати рецензію</button>
+            </form>
+          </div>
+
+          <!-- РЕЦЕНЗІЇ -->
+          <div>
+            <h2 class="section-title">НЕЩОДАВНІ РЕЦЕНЗІЇ</h2>
+            <div class="reviews-list">
+
+              <article class="review-card">
+                <div class="review-header">
+                  <div class="review-author">
+                    <img src="images/user-avatar.jpg" alt="TooseFn" class="review-avatar-img">
+                    <span>TooseFn</span>
+                  </div>
+                  <span class="review-time">2 дні тому</span>
+                </div>
+                <div class="review-score">★★★★★ 4.8 / 5.0</div>
+                <p class="review-text">
+                  Неймовірна динаміка, стабільний FPS та регулярні оновлення, які постійно освіжають гру. Єдиний мінус — баланс зброї та сезонної мети іноді штормить у перші тижні після патчів, але розробники це швидко фіксять. Загалом один із найкращих батл-роялів!
+                </p>
+              </article>
+
+              <article class="review-card">
+                <div class="review-header">
+                  <div class="review-author">
+                    <img src="images/user-avatar.jpg" alt="PeterBot" class="review-avatar-img">
+                    <span>PeterBot</span>
+                  </div>
+                  <span class="review-time">1 тиждень тому</span>
+                </div>
+                <div class="review-score">★★★★★ 5.0 / 5.0</div>
+                <p class="review-text">
+                  Гра постійно розвивається й ніколи не набридає! Режим "Нульова висота" зробив геймплей ідеальним для тих, хто любить чисту динамічну стрільбу без нескінченного будівництва. А грати сквадом із друзями вечорами — суцільне задоволення.
+                </p>
+              </article>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ПРАВИЙ САЙДБАР ДЕТАЛЕЙ -->
+        <aside class="details-sidebar">
+
+          <div class="info-box">
+            <h3 class="section-title">ДАНІ ПРО ГРУ</h3>
+
+            <div class="info-item">
+              <span class="info-label">ДАТА ВИХОДУ</span>
+              <span class="info-value">21 ЛИПНЯ 2017 РОКУ</span>
+            </div>
+
+            <div class="info-item">
+              <span class="info-label">РОЗРОБНИК</span>
+              <span class="info-value">EPIC GAMES</span>
+            </div>
+
+            <div class="info-item">
+              <span class="info-label">ВИДАВЕЦЬ</span>
+              <span class="info-value">EPIC GAMES</span>
+            </div>
+
+            <div class="info-item">
+              <span class="info-label">ДВИЖОК</span>
+              <span class="info-value">UNREAL ENGINE</span>
+            </div>
+
+            <div class="info-item">
+              <span class="info-label">ВІКОВИЙ РЕЙТИНГ</span>
+              <span class="info-value">12+</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="section-title">СХОЖІ ІГРИ</h3>
+            <div class="similar-card">
+              <img src="images/pubg.jpg" alt="PUBG" class="similar-img">
+              <div>
+                <div class="similar-title">PUBG</div>
+                <div class="similar-year">2017</div>
+              </div>
+              <span class="similar-score">★ 4.3</span>
+            </div>
+          </div>
+
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- РОЗДІЛЮВАЧ -->
+    <hr class="page-divider">
+
+    <!-- 3 РОЗДІЛ (МОДУЛЬ 6): БЛОК З ЦІНАМИ (GAMEVAULT PASS) -->
+    <section id="pricing-section" class="pricing-container">
+      <div class="pricing__header">
+        <span class="badge badge-cyan">GAMEVAULT PASS</span>
+        <h2 class="pricing__title">Оберіть свій рівень доступу</h2>
+        <p class="pricing__subtitle">Відкрийте розширену статистику, хмарні збереження та преміум-значки профілю.</p>
+      </div>
+
+      <div class="pricing__grid">
+
+        <!-- Пакет 1: Базовий -->
+        <article class="plan">
+          <h3 class="plan__name">Старт</h3>
+          <p class="plan__price">0 <span>₴ / міс</span></p>
+          <p class="plan__desc">Базовий трекінг ігор та доступ до спільноти.</p>
+          <ul class="plan__list">
+            <li>Каталог ігор та фільтрація</li>
+            <li>Трекер прогресу до 15 ігор</li>
+            <li>Публікація рецензій і оцінок</li>
+            <li>Базова картка профілю</li>
+          </ul>
+          <a class="btn btn--ghost plan__btn" href="#profile-section">Почати безкоштовно</a>
+        </article>
+
+        <!-- Пакет 2: Популярний -->
+        <article class="plan plan--featured">
+          <span class="plan__badge">Найпопулярніший</span>
+          <h3 class="plan__name">Pro Гравець</h3>
+          <p class="plan__price">199 <span>₴ / міс</span></p>
+          <p class="plan__desc">Повний набір інструментів для активних геймерів.</p>
+          <ul class="plan__list">
+            <li>Необмежена бібліотека ігор</li>
+            <li>Детальна аналітика часу та досягнень</li>
+            <li>Неонова рамка аватара та значок PRO</li>
+            <li>Сповіщення про знижки та оновлення</li>
+            <li>Без реклами на всій платформі</li>
+          </ul>
+          <a class="btn btn--accent plan__btn" href="#profile-section">Оформити Pro</a>
+        </article>
+
+        <!-- Пакет 3: Розширений -->
+        <article class="plan">
+          <h3 class="plan__name">Ultimate Squad</h3>
+          <p class="plan__price">349 <span>₴ / міс</span></p>
+          <p class="plan__desc">Для команд, стрімерів та колекціонерів.</p>
+          <ul class="plan__list">
+            <li>Усі переваги тарифу Pro Гравець</li>
+            <li>Спільні списки та статистика для 4 друзів</li>
+            <li>Ранній доступ до бета-функцій</li>
+            <li>Пріоритетна підтримка 24/7</li>
+          </ul>
+          <a class="btn btn--ghost plan__btn" href="#profile-section">Обрати Ultimate</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- РОЗДІЛЮВАЧ -->
+    <hr class="page-divider">
+
+    <!-- 4 РОЗДІЛ: ПРОФІЛЬ КОРИСТУВАЧА -->
+    <section id="profile-section" class="profile-container">
+
+      <!-- ВЕРХНЯ КАРТКА КОРИСТУВАЧА -->
+      <div class="profile-header-card">
+        <div class="profile-user-info">
+          <div class="avatar-ring">
+            <img src="images/user-avatar.jpg" alt="Гравець1" class="profile-avatar-img">
+          </div>
+          <div>
+            <div class="profile-username">
+              Гравець1
+              <span class="level-badge">Рівень 42</span>
+            </div>
+            <div class="profile-tag">#123456</div>
+          </div>
+        </div>
+
+        <div class="xp-progress-wrap">
+          <div class="xp-top-info">
+            <span>XP Прогрес</span>
+            <span class="xp-values">2,450 / 3,000 XP</span>
+          </div>
+          <div class="xp-bar-bg">
+            <div class="xp-bar-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ЧОТИРИ БЛОКИ СТАТИСТИКИ -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div>
+            <div class="stat-number">14</div>
+            <div class="stat-label">Завершені ігри</div>
+          </div>
+          <div class="stat-icon">🏆</div>
+        </div>
+
+        <div class="stat-card">
+          <div>
+            <div class="stat-number">2</div>
+            <div class="stat-label">Зараз граю</div>
+          </div>
+          <div class="stat-icon">🎮</div>
+        </div>
+
+        <div class="stat-card">
+          <div>
+            <div class="stat-number">542 год.</div>
+            <div class="stat-label">Загальний час у грі</div>
+          </div>
+          <div class="stat-icon">⏱</div>
+        </div>
+
+        <div class="stat-card">
+          <div>
+            <div class="stat-number">118 / 150</div>
+            <div class="stat-label">Досягнень відкрито</div>
+          </div>
+          <div class="stat-icon">🎖</div>
+        </div>
+      </div>
+
+      <!-- ОСНОВНА СІТКА ПРОФІЛЮ -->
+      <div class="profile-content-layout">
+
+        <!-- ЛІВА КОЛОНКА -->
+        <div class="profile-left-col">
+
+          <!-- ЗАРАЗ ГРАЮ -->
+          <div>
+            <h2 class="section-title">ЗАРАЗ ГРАЮ</h2>
+            <div class="now-playing-grid">
+
+              <div class="now-playing-card">
+                <img src="images/fortnite-banner.jpg" alt="Fortnite" class="now-playing-img">
+                <div class="now-playing-info">
+                  <div class="now-playing-title">Fortnite</div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 78%;"></div>
+                  </div>
+                  <div class="progress-text-row">
+                    <span>ПРОГРЕС</span>
+                    <span>78%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="now-playing-card">
+                <img src="images/pubg.jpg" alt="PUBG" class="now-playing-img">
+                <div class="now-playing-info">
+                  <div class="now-playing-title">PUBG</div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 45%;"></div>
+                  </div>
+                  <div class="progress-text-row">
+                    <span>ПРОГРЕС</span>
+                    <span>45%</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- НЕЩОДАВНІ ДОСЯГНЕННЯ -->
+          <div>
+            <h2 class="section-title">НЕЩОДАВНІ ДОСЯГНЕННЯ</h2>
+            <div class="achievements-list">
+
+              <div class="achievement-card">
+                <img src="images/top1-trophy.jpg" alt="ТОП-1" class="ach-icon-img">
+                <div class="achievement-info">
+                  <h4>ТОП-1</h4>
+                  <p>Займіть 1 місце в королівській битві.</p>
+                  <div class="achievement-date">Здобуто 23 вересня</div>
+                </div>
+              </div>
+
+              <div class="achievement-card">
+                <img src="images/achieve-car.jpg" alt="Швидкісний Їздок" class="ach-icon-img">
+                <div class="achievement-info">
+                  <h4>Швидкісний Їздок</h4>
+                  <p>Проїдьте 3000м за один матч.</p>
+                  <div class="achievement-date">Здобуто 21 вересня</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ПРАВА КОЛОНКА (АКТИВНІСТЬ) -->
+        <aside class="profile-right-col">
+          <h2 class="section-title">АКТИВНІСТЬ</h2>
+          <div class="activity-timeline">
+
+            <div class="activity-item">
+              <div class="activity-title">Почав грати Fortnite</div>
+              <div class="activity-time">1 годину назад</div>
+            </div>
+
+            <div class="activity-item">
+              <div class="activity-title">Здобуто досягнення ТОП-1</div>
+              <div class="activity-time">Вчора</div>
+            </div>
+
+            <div class="activity-item">
+              <div class="activity-title">Завершена кампанія Metro: Exodus</div>
+              <div class="activity-time">3 дні тому</div>
+            </div>
+
+          </div>
+        </aside>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-box">
+    <a href="#catalog-section" class="logo">
+      <span class="logo-badge">GV</span>
+      <span class="logo-title">GameVault</span>
+    </a>
+    <p class="footer-desc">
+      GameVault — платформа для гравців, де ви можете відстежувати прогрес, досягнення та активність у своїх улюблених іграх.
+    </p>
+
+    <div class="footer-contacts">
+      <span>+38 (044) 123-45-67</span>
+      <span>support@gamevault.ua</span>
+    </div>
+
+    <div class="footer-links">
+      <a href="#catalog-section" class="footer-link">Бібліотека</a>
+      <a href="#details-section" class="footer-link">Спільнота</a>
+      <a href="#pricing-section" class="footer-link">Підписка</a>
+      <a href="#profile-section" class="footer-link">Профіль</a>
+      <a href="#catalog-section" class="footer-link">Політика конфіденційності</a>
+      <a href="#catalog-section" class="footer-link">Умови користування</a>
+    </div>
+
+    <div class="footer-copy">
+      © 2026 GameVault. Всі права захищено.
+    </div>
+  </footer>
+
+</body>
+</html>
