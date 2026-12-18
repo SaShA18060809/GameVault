@@ -445,7 +445,7 @@ textarea:focus-visible {
 .hero-bg {
   background:
     linear-gradient(180deg, rgba(13, 16, 29, 0.4) 0%, rgba(10, 12, 20, 0.92) 100%),
-    url('images/fortnite-banner.jpg') center/cover no-repeat;
+    url('images/fortnite-banner.webp') center/cover no-repeat;
 }
 
 .hero-info {
@@ -687,7 +687,7 @@ textarea:focus-visible {
 .details-hero {
   background:
     linear-gradient(180deg, rgba(13, 16, 29, 0.4) 0%, rgba(10, 12, 20, 0.95) 100%),
-    url('images/fortnite-banner.jpg') center/cover no-repeat;
+    url('images/fortnite-banner.webp') center/cover no-repeat;
 }
 
 .hero-tags {
